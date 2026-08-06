@@ -4,9 +4,11 @@
 
 ### Hey there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px"> I'm Gaurav Patil
 
-Navigating the tech world as a Computer Science undergrad at **IIIT Kota**. I'm a technology enthusiast with a deep passion for Cloud infrastructure, DevOps, and backend architecture. My idea of fun? Tackling scary bugs, competing in hackathons, and diving deep into distributed systems.
+Navigating the tech world as a Computer Science undergrad at **IIIT Kota**.
+I'm a technology enthusiast with a deep passion for Cloud infrastructure, DevOps, and backend architecture. 
+My idea of fun? playing geoguessr,Tackling scary bugs, competing in hackathons, and diving deep into distributed system.
 
-Beyond the screen, I am a competitive programmer enthusiast and active contributor in cloud native . I believe in the power of collaboration and I'm always open to exciting opportunities. You can catch me at [gauravpatil232005@gmail.com](mailto:gauravpatil232005@gmail.com). Let's build something amazing together!
+Beyond the screen, I am a competitive programmer enthusiast and active contributor in cloud native Ecosystem . I believe in the power of collaboration and I'm always open to exciting opportunities. You can catch me at [gauravpatil232005@gmail.com](mailto:gauravpatil232005@gmail.com). Let's build something amazing together!
 
 
 ## 🛠️ Languages & Tools
@@ -25,6 +27,26 @@ Beyond the screen, I am a competitive programmer enthusiast and active contribut
   <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="redis" width="40" height="40"/> </a>
 </p>
 
+---
+
+**Technical Profile**
+Languages: C/C++, Golang, JavaScript, Dart
+Backend: Node.js, Express.js, Socket.io
+Cloud & Infra: AWS, GCP, Docker, Kubernetes, GitHub Actions CI/CD
+Databases: PostgreSQL, MongoDB, Redis, BullMQ, Drizzle ORM
+Testing & Tooling: Git, Artillery, MediaPipe, Mapbox GL JS
+Frontend: React.js, Tailwind CSS, Flutter
+
+**Achievements**
+Winner, OpenAI x Enigma Hackathon: Secured 1st position among 100+ teams.
+1st Runner Up, MCD Delhi Hack4Delhi: Stood out among 1100+ competing teams,Developed a Simulation Engine for One nation One Election 
+Finalist, IIT Bombay CoGrad AI EDUTHON: Ranked in the Top 20 out of 500+ teams, Worked on AI teaching Evaluator App
+Open Source Milestone: Active contributor to CNCF projects including HAMi and Kmesh.
+
+**Links**
+GitHub -> github.com/devGPP23
+LinkedIn -> [gauravpatil232005](https://www.linkedin.com/in/gaurav-patil-4a48b528a/)
+Email -> gauravpatil232005@gmail.com
 ---
 
 ## 📊 GitHub Stats
