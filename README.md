@@ -28,26 +28,25 @@ Beyond the screen, I am a competitive programmer enthusiast and active contribut
 </p>
 
 ---
+### 💻 Technical Profile
+- **Languages:** C/C++, Golang, JavaScript, Dart
+- **Backend:** Node.js, Express.js, Socket.io
+- **Cloud & Infra:** AWS, GCP, Docker, Kubernetes, GitHub Actions CI/CD
+- **Databases:** PostgreSQL, MongoDB, Redis, BullMQ, Drizzle ORM
+- **Testing & Tooling:** Git, Artillery, MediaPipe, Mapbox GL JS
+- **Frontend:** React.js, Tailwind CSS, Flutter
 
-**Technical Profile**
-Languages: C/C++, Golang, JavaScript, Dart
-Backend: Node.js, Express.js, Socket.io
-Cloud & Infra: AWS, GCP, Docker, Kubernetes, GitHub Actions CI/CD
-Databases: PostgreSQL, MongoDB, Redis, BullMQ, Drizzle ORM
-Testing & Tooling: Git, Artillery, MediaPipe, Mapbox GL JS
-Frontend: React.js, Tailwind CSS, Flutter
+### 🏆 Achievements
+- **Winner, OpenAI x Enigma Hackathon:** Secured 1st position among 100+ teams.
+- **1st Runner Up, MCD Delhi Hack4Delhi:** Stood out among 1100+ competing teams, Developed a Simulation Engine for One nation One Election
+- **Finalist, IIT Bombay CoGrad AI EDUTHON:** Ranked in the Top 20 out of 500+ teams, Worked on AI teaching Evaluator App
+- **Open Source Milestone:** Active contributor to CNCF projects including HAMi and Kmesh.
 
-**Achievements**
-Winner, OpenAI x Enigma Hackathon: Secured 1st position among 100+ teams.
-1st Runner Up, MCD Delhi Hack4Delhi: Stood out among 1100+ competing teams,Developed a Simulation Engine for One nation One Election 
-Finalist, IIT Bombay CoGrad AI EDUTHON: Ranked in the Top 20 out of 500+ teams, Worked on AI teaching Evaluator App
-Open Source Milestone: Active contributor to CNCF projects including HAMi and Kmesh.
+### 🔗 Links
+- **GitHub:** [github.com/devGPP23](https://github.com/devGPP23)
+- **LinkedIn:** [gauravpatil232005](https://linkedin.com/in/gauravpatil232005)
+- **Email:** [gauravpatil232005@gmail.com](mailto:gauravpatil232005@gmail.com)
 
-**Links**
-GitHub -> github.com/devGPP23
-LinkedIn -> [gauravpatil232005](https://www.linkedin.com/in/gaurav-patil-4a48b528a/)
-Email -> gauravpatil232005@gmail.com
----
 
 ## 📊 GitHub Stats
 
