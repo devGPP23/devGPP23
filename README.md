@@ -4,7 +4,7 @@
 
 ### Hey there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px"> I'm Gaurav Patil
 
-Navigating the tech world as a Computer Science undergrad at **IIIT Kota**.
+Navigating the tech world as a Computer Science undergrad 
 I'm a technology enthusiast with a deep passion for Cloud infrastructure, DevOps, and backend architecture. 
 My idea of fun? playing geoguessr,Tackling scary bugs, competing in hackathons, and diving deep into distributed system.
 
