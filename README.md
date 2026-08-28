@@ -44,7 +44,7 @@ Beyond the screen, I am a competitive programmer enthusiast and active contribut
 
 ### 🔗 Links
 - **GitHub:** [github.com/devGPP23](https://github.com/devGPP23)
-- **LinkedIn:** [gauravpatil232005](https://linkedin.com/in/gauravpatil232005)
+- **LinkedIn:** [Gaurav Patil](https://www.linkedin.com/in/gaurav-patil-4a48b528a/)
 - **Email:** [gauravpatil232005@gmail.com](mailto:gauravpatil232005@gmail.com)
 
 
