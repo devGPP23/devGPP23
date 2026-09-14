@@ -37,7 +37,7 @@ Beyond the screen, I am a competitive programmer enthusiast and active contribut
 - **Frontend:** React.js, Tailwind CSS, Flutter
 
 ### 🏆 Achievements
-- **Linux Foundation (LFX) Mentee at CNCF-Kmesh'26 
+- **Linux Foundation (LFX) Mentee at CNCF-Kmesh'26** 
 - **Winner, OpenAI x Enigma Hackathon:** Secured 1st position among 100+ teams.
 - **1st Runner Up, MCD Delhi Hack4Delhi:** Stood out among 1100+ competing teams, Developed a Simulation Engine for One nation One Election
 - **Finalist, IIT Bombay CoGrad AI EDUTHON:** Ranked in the Top 20 out of 500+ teams, Worked on AI teaching Evaluator App
