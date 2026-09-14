@@ -37,6 +37,7 @@ Beyond the screen, I am a competitive programmer enthusiast and active contribut
 - **Frontend:** React.js, Tailwind CSS, Flutter
 
 ### 🏆 Achievements
+- **Linux Foundation (LFX) Mentee at CNCF-Kmesh'26 
 - **Winner, OpenAI x Enigma Hackathon:** Secured 1st position among 100+ teams.
 - **1st Runner Up, MCD Delhi Hack4Delhi:** Stood out among 1100+ competing teams, Developed a Simulation Engine for One nation One Election
 - **Finalist, IIT Bombay CoGrad AI EDUTHON:** Ranked in the Top 20 out of 500+ teams, Worked on AI teaching Evaluator App
@@ -44,7 +45,7 @@ Beyond the screen, I am a competitive programmer enthusiast and active contribut
 
 ### 🔗 Links
 - **GitHub:** [github.com/devGPP23](https://github.com/devGPP23)
-- **LinkedIn:** [Gaurav Patil](https://www.linkedin.com/in/gaurav-patil-4a48b528a/)
+- **LinkedIn:** [Gaurav Patil](https://www.linkedin.com/in/gauravp23/)
 - **Email:** [gauravpatil232005@gmail.com](mailto:gauravpatil232005@gmail.com)
 
 
